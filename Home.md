@@ -7,3 +7,6 @@
 3. ### Configure
 
 ### FAQ
+
+- How do I add courses ?
+- How to Style the framework ?
