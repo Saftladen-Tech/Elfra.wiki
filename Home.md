@@ -4,22 +4,14 @@
 
 1. ### Install
 
-# Elfra
-
-E-Learning Framework
-
-## How to Install and Use:
-
-To install and use our service, we use docker to containerize it.
-
-> ### ⚠️ IMPORTANT ⚠️
+> #### ⚠️ IMPORTANT ⚠️
 >
 > Make sure you have [supabase setup](www.supabase.com) and created a ".env" file with the necessary environment variables.
 > _You can use the ".env.example" file as a reference._
 
 ---
 
-### Method 1: Build it for later re-use of the Image
+#### Method 1: Build it for later re-use of the Image
 
 To Build the current Version use the command:
 
@@ -32,7 +24,7 @@ To run the container now use this command:
 > `docker compose up`
 > \*This will start the latest Version used in docker compose
 
-#### OR THIS
+##### OR THIS
 
 > <pre> docker run -d \
 > &emsp; --name elfra-app \
@@ -51,14 +43,14 @@ Now you can stop/end the container by using
 > `docker compose stop`
 > _Keeps files and mounted volumes_
 
-#### OR
+##### OR
 
 > `docker compose down`
 > !! If you use "down" the container will also get removed !!
 
 ---
 
-### Method 2: Build and start it
+#### Method 2: Build and start it
 
 To Build the current Version use the command:
 
@@ -71,7 +63,7 @@ Now you can stop/end the container by using
 > `docker compose stop`
 > _Keeps files and mounted volumes_
 
-#### OR
+##### OR
 
 > `docker compose down`
 > !! If you use "down" the container will also get removed !!
