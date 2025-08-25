@@ -27,15 +27,16 @@ To run the container now use this command:
 
 OR THIS
 
-> <pre> docker run -d \
-> &emsp; --name elfra-app \
-> &emsp; -p 3000:3000 \
-> &emsp; -v courses:/app/content/courses \
-> &emsp; -v config:/app/customconfig \
-> &emsp; -e NODE_ENV=production \
-> &emsp; --restart unless-stopped \
-> &emsp; elfra:1.0.0
-> </pre>
+>```Shell
+> docker run -d
+>   --name elfra-app
+>   -p 3000:3000 
+>   -v courses:/app/content/courses
+>   -v config:/app/customconfig 
+>   -e NODE_ENV=production 
+>   --restart unless-stopped 
+>   elfra:1.0.0
+> ```
 > _Replace "x.x.x" with the version number of the tag you are installing._ E.g.: 1.0.0  
 > 🚩 If you use this command you have to use `docker stop <container_id_or_name>` to stop it
 
