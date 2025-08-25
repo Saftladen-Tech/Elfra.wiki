@@ -12,6 +12,10 @@
 
 ---
 
+We recommed to download the latest stable release and not use the mainbranch for your install!
+
+---
+
 #### Method 1: Build it for later re-use of the Image
 
 To Build the current Version use the command:
