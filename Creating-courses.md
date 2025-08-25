@@ -2,7 +2,7 @@
 
 ELFRA Courses are mainly written in Markdown. But still you can embed videos and images.
 
-The structure we need for the course is the following: 
+The structure we need for the courses is the following: 
 
 - Course Name
   - Topic 1
