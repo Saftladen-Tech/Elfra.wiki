@@ -76,10 +76,12 @@ Inside the policies you have to configure, who can access what. This limits the 
 **Target Roles:** _authenticated_
 
 Code:  
-`alter policy "Enable insert for authenticated users only"
+```sql
+alter policy "Enable insert for authenticated users only"
 on "public"."progress_tracking"
 to authenticated
-with check ( true );`
+with check ( true );
+```
 
 ### Policy 2: Enable users to view their own data only
 
@@ -90,10 +92,12 @@ with check ( true );`
 **Target Roles:** _authenticated_
 
 Code:  
-`alter policy "Enable users to view their own data only"
+```sql
+alter policy "Enable users to view their own data only"
 on "public"."progress_tracking"
 to authenticated
-using ( (( SELECT auth.uid() AS uid) = user_id) );`
+using ( (( SELECT auth.uid() AS uid) = user_id) );
+```
 
 ### Policy 3: Users can update their own progress
 
@@ -104,10 +108,12 @@ using ( (( SELECT auth.uid() AS uid) = user_id) );`
 **Target Roles:** _authenticated_
 
 Code:  
-`alter policy "Users can update their own progress"
+```sql
+alter policy "Users can update their own progress"
 on "public"."progress_tracking"
 to authenticated
-using( (user_id = auth.uid()) with check ((user_id = auth.uid()));`
+using( (user_id = auth.uid()) with check ((user_id = auth.uid()));
+```
 
 ### SignIN Providers
 
