@@ -24,7 +24,7 @@ To run the container now use this command:
 > `docker compose up`
 > \*This will start the latest Version used in docker compose
 
-##### OR THIS
+OR THIS
 
 > <pre> docker run -d \
 > &emsp; --name elfra-app \
@@ -43,7 +43,7 @@ Now you can stop/end the container by using
 > `docker compose stop`
 > _Keeps files and mounted volumes_
 
-##### OR
+OR
 
 > `docker compose down`
 > !! If you use "down" the container will also get removed !!
@@ -63,7 +63,7 @@ Now you can stop/end the container by using
 > `docker compose stop`
 > _Keeps files and mounted volumes_
 
-##### OR
+OR
 
 > `docker compose down`
 > !! If you use "down" the container will also get removed !!
