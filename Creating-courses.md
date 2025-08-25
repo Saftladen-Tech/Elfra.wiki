@@ -55,4 +55,6 @@ It NEEDS the following information inside:
 `description: Insert a short description of your topic here`   
 `type: "chapter"` > This can only be "chapter"! 
 
-After you have configured these files you can add as many ".md" files to your topics as you want. They can be as long as you want and can have everything inside them that a ".md" file can process. Inside the base configuration of ELFRA, we provide an example course, wich you can delete after your setup!
+After you have configured these files you can add as many ".md" files to your topics as you want. They can be as long as you want and can have everything inside them that a ".md" file can process. As you have seen on the example above, at the beginning of the "names" are numbers. We uses these to keep the files in the correct order! So dont forget them, if you do, your course could get scrambled up!   
+
+Inside the base configuration of ELFRA, we provide an example course, wich you can delete after your setup! 
