@@ -20,6 +20,8 @@ We recommed to download the latest stable release and not use the main branch fo
 
 To Build the current Version use the command:
 
+🛑 _Don't build the container if you haven't created the '.env' file with the correct variables yet!_
+
 > `docker compose build`
 
 This builds the container under the name "Elfra" with the current version as "tag".
