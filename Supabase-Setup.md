@@ -126,3 +126,16 @@ To use the correct redirects in the production page, you need to configure your 
 Your Site URL and also your Redirect URLs should be the address of your planned website. 
 
 e.g.: _https://wwww.thisismyelfrapage.com_
+
+## 5. Getting the needed secrets
+
+Now, to connect your supabase project to your ELFRA instance, you need to get 2 values out of your project.  
+
+- SUPABASE_URL
+- SUPABASE_KEY
+
+To get the supabase url, you need to go to your project settings inside supabase. Inside you want to click on "data api". There you need to copy the "Project URL" and paste it into your .env file with the variable name "SUPABASE_URL" (You can use the '.env.example' as baseline for your '.env').
+
+Secondly, you need the "anon public key". To get this one, we need to stay inside the project settings, but select "API Keys". Inside, there is a section called "Legacy API keys". There you want to copy the "anon public" - Key and paste it into the "SUPABASE_KEY" inside your .env file.
+
+### Now you are all set and can start configuring and setting up your ELFRA!
