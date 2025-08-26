@@ -79,7 +79,6 @@ To use them, you need to wrap your content with them. Here are some examples:
   
 <br>
 <br>
-<br>
   
 > **CParagraph**
 > ```md
