@@ -55,6 +55,45 @@ It NEEDS the following information inside:
 `description: Insert a short description of your topic here`   
 `type: "chapter"` > This can only be "chapter"! 
 
-After you have configured these files you can add as many ".md" files to your topics as you want. They can be as long as you want and can have everything inside them that a ".md" file can process. As you have seen on the example above, at the beginning of the "names" are numbers. We uses these to keep the files in the correct order! So dont forget them, if you do, your course could get scrambled up!   
+<br>
+
+### Adding Content
+
+After you have configured these files you can add as many ".md" files to your topics as you want. They can be as long as you want and can have everything inside them that a ".md" file can process. 
+
+Since we use custom styling, you can use this too. Currently there are two custom styles. One for text and one for images. 
+
+- CImage
+- CParagraph
+
+To use them, you need to wrap your content with them. Here are some examples: 
+
+<br>
+ 
+> **CImage**
+> ```md
+> ::CImage
+> ![example](https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg?_gl=1*1gewkzc*_ga*NjM1NjMzMDcwLjE3NTYyMDAyODA.*_ga_8JE65Q40S6*czE3NTYyMDAyODAkbzEkZzEkdDE3NTYyMDAzMDckajMzJGwwJGgw)
+> ::
+> ```
+  
+<br>
+<br>
+<br>
+  
+> **CParagraph**
+> ```md
+> ::CParagraph
+> Ipsum eget ad est vulputate volutpat sem habitant. Tincidunt inceptos tempus facilisi tempus id facilisis nulla cursus sapien? Enim vestibulum
+> morbised hendrerit gravida. Potenti eget eros dictum euismod rhoncus ultrices consectetur sociosqu? Urna velit natoque ex ad ullamcorper cras
+> dictumst. Ornare ultricies tincidunt litora diam pulvinar magnis iaculis tristique sed. Purus augue lorem torquent litora accumsan curabitur quis
+> lacinia. Tristique erat non ac id, rhoncus cursus. Neque vulputate dolor euismod viverra tempus mi sodales turpis. Orci montes nec habitasse,
+> fermentum parturient lectus.
+> ::
+> ```
+
+<br>
+
+As you have seen on the example above, at the beginning of the "names" are numbers. We uses these to keep the files in the correct order! So dont forget them, if you do, your course could get scrambled up!   
 
 Inside the base configuration of ELFRA, we provide an example course, wich you can delete after your setup! 
