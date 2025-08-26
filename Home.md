@@ -7,8 +7,8 @@
 
 > #### ⚠️ IMPORTANT ⚠️
 >
-> Make sure you have [supabase setup](https://github.com/Saftladen-Tech/Elfra/wiki/Supabase-Setup) and created a ".env" file with the necessary environment variables.
-> _You can use the ".env.example" file as a reference._
+> Make sure you have [supabase setup](https://github.com/Saftladen-Tech/Elfra/wiki/Supabase-Setup) and created a ".env" file with the necessary environment variables. (The file needs to be created in the root directory)
+> _You can use the ".env.example" file as a reference/base._
 
 ---
 
