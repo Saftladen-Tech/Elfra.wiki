@@ -61,7 +61,7 @@ It NEEDS the following information inside:
 
 After you have configured these files you can add as many ".md" files to your topics as you want. They can be as long as you want and can have everything inside them that a ".md" file can process. 
 
-Since we use custom styling, you can use this too. Currently there are two custom styles. One for text and one for images. 
+Since we use custom styling for some elements, we suggest you use these too. Currently there are two custom styles. One for text and one for images. 
 
 - CImage
 - CParagraph
