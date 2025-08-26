@@ -32,7 +32,7 @@ As already statet the folders are structured exactly like the main structure for
     - 📄 1.Content1_T2.md
     - 📄 2.Conten2_T2.md
 
-The .navigation.yml files are purely for navigation, but they are important! We need to types. 
+The .navigation.yml files are purely for navigation, but they are important! We need two types. 
 
 #### Type 1: "Main" .navigation.yml
 
