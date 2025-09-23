@@ -47,5 +47,5 @@ To add courses, you can just create one following the steps [here](https://githu
 </details>
 <details>
 <summary>How to Style the framework ?</summary>
-If you want to style ELFRA please use the [Elfra Config Tool](https://github.com/Saftladen-Tech/Elfra-Config-Tool) to create the configfile with the styling you want!
+If you want to style ELFRA please use the [text](https://github.com/Saftladen-Tech/Elfra-Config-Tool) to create the configfile with the styling you want!
 </details>
