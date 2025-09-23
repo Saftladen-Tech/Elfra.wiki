@@ -35,11 +35,10 @@ If you want to know how to create a course [click here](https://github.com/Saftl
 
 ### Configure
 
+Please do NOT edit the generated config.ts file!
 
+#### elfra_config in ELFRA
 
-#### elfra_config
-
-This folder is generated in your Home directory (~/elfra/config) on first start of the container.
 This folder is home to your config.ts file which is being created and edited by the [Elfra Config Tool](https://github.com/Saftladen-Tech/Elfra-Config-Tool)
 
 </details>
