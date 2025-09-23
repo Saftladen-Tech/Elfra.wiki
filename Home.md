@@ -30,7 +30,7 @@ The course names can be created here for the overview on the main page. You can 
 
 Now since you have everything setup, you can start to configure your application and add courses. For now, courses have to be created manually. Down the road this should be done with the [Elfra Config Tool](https://github.com/Saftladen-Tech/Elfra-Config-Tool). 
 
-If you want to know how to create a course [click here](https://github.com/Saftladen-Tech/Elfra/wiki/Creating-courses)
+If you want to know how to create a course [click here](https://github.com/Saftladen-Tech/Elfra/wiki/Creating-courses).
 
 ### Configure
 
