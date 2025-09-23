@@ -27,13 +27,14 @@ The color selection defines the design and can be changed as desired using RGB c
 The course names can be created here for the overview on the main page. You can also choose from the predefined colors here.
 
 <h2> 2. Getting Started & Configure</h2>
+
 Now since you have everything setup, you can start to configure your application and add courses. For now, courses have to be created manually. Down the road this should be done with the [Elfra Config Tool](https://github.com/Saftladen-Tech/Elfra-Config-Tool). 
 
 If you want to know how to create a course [click here](https://github.com/Saftladen-Tech/Elfra/wiki/Creating-courses)
 
 ### Configure
 
-Please do NOT edit the generated config.ts file!
+#### ⚠️ Please do NOT edit the generated config.ts file!
 
 #### elfra_config in ELFRA
 
@@ -43,9 +44,13 @@ This folder is home to your config.ts file which is being created and edited by 
 
 <details>
 <summary>How do I add courses ?</summary>
+
 To add courses, you can just create one following the steps [here](https://github.com/Saftladen-Tech/Elfra/wiki/Creating-courses). After you have created on, you need to add it to the "elfra_course" volume inside docker!
+
 </details>
 <details>
 <summary>How to Style the framework ?</summary>
+
 If you want to style ELFRA please use the [Elfra](https://github.com/Saftladen-Tech/Elfra-Config-Tool) to create the configfile with the styling you want!
+
 </details>
