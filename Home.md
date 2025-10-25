@@ -96,6 +96,7 @@ Its importand to know that you will get 2 folder bind into the docker container:
 
 📂: elfra_courses  
 📂: elfra_config
+📂: elfra_data
 
 #### elfra_courses
 
@@ -106,6 +107,11 @@ Here you can manage your WBTs and edit them. For now you have to make them by ha
 
 This folder is generated in your Home directory (~/elfra/config) on first start of the container.
 This folder is home to your config.ts file wich is beeing created and edited by the [Elfra Config Tool](https://github.com/Saftladen-Tech/Elfra-Config-Tool)
+
+#### elfra_data
+
+This folder is generated in your Home directory (~/elfra/data) on first start of the container.
+This folder is home to all the data wich is referenced inside Elfra. Images, Fonts and so on.
 
 </details>
 
