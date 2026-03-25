@@ -3,6 +3,9 @@
 > In this wiki, you'll find all of the related documentation of features and sections for getting started and configuring the framwork for your needs!
 
 <img alt="Roadmap" src="https://github.com/user-attachments/assets/ddae1dee-8805-4e37-a21f-e32ba8a53e75" />
+The documentation in german
+
+[ELFRA Abschlussdokumentation_032026.pdf](https://github.com/user-attachments/files/26237938/ELFRA.Abschlussdokumentation_032026.pdf)
 
 <details>
 <summary><h2> 1. Install</h1></summary>
@@ -17,6 +20,9 @@
 We recommed to download the latest stable release and not use the main branch for your install!
 
 ---
+
+
+
 
 #### Method 1: Build it for later re-use of the Image
 
